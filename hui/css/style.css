@@ -1,0 +1,33 @@
+body {
+    padding: 120px;
+    text-align: center;
+}
+
+.nnn {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+#title {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 60px;
+}
+
+#para {
+    color: #555;
+}
+
+.link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.phot {
+    width: 190px;
+}
